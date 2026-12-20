@@ -7,11 +7,13 @@
     "preview": [
       "media/截图 (1).png",
       "media/截图 (4).png",
+      "media/截图 (3).png",
       "media/截图 (6).png",
-      "media/截图 (3).png"
+      "media/04_总览.png",
+      "media/03_首页.png"
     ],
     "icon": "media/道法资料库-应用图标.png",
-    "cover": "media/道法资料库-封面图.png",
+    "cover": "media/封面_cover_1200x800.jpg",
     "author": [
       {
         "name": "smdyz",
